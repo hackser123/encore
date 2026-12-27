@@ -2,7 +2,7 @@
 
 A macro app for Windows, written in Rust. Show it an object once and it finds and clicks the rest.
 
-Build it as shown below, then run `encore.exe`. Nothing else needs installing.
+Download `Encore.exe` from the [latest release](https://github.com/hackser123/encore/releases/latest) and run it. Nothing needs installing.
 
 | Page | What it does |
 | --- | --- |
